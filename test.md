@@ -1,6 +1,6 @@
 Welcome to the test-wiki wiki!
 
-test[^1]
+ttt[test][^1]
 
 |||
 
