@@ -2,6 +2,8 @@ Welcome to the test-wiki wiki!
 <!-- dummy comment line for breaking list -->
 :grin:  aaa
 
+[[Home]]
+
 ttt[test][^1]
 
     aaa
